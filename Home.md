@@ -1,3 +1,3 @@
 Welcome to the jismesh-js wiki!
 
-[[How to Release]]
+[[リリース手順|How to Release]]
