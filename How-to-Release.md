@@ -12,7 +12,7 @@ npm run build
 # パッケージ作成してみる
 tar tvf $(npm pack)
 
-npm version patch    # patch or minor or major
+npm version minor    # patch or minor or major
 git push --tags
 
 # アップロード
