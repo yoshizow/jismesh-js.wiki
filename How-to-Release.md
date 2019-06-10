@@ -1,6 +1,8 @@
 # リリース手順
 
 ```bash
+git branch    # → master であることを確認
+
 # テストが通ることを確認
 npm test
 
